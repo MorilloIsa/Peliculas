@@ -1,0 +1,22 @@
+.app {
+        display: grid;
+        grid-template-rows: auto 1fr auto;
+        min-height: 100vh;
+    }
+
+    .sombra{
+  
+  z-index: 100;
+  background-color: rgba(0, 0, 0, 0.4);
+  padding-left: 100px;
+  height: 100vh;
+}
+
+.youtube-container{
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+
+}
